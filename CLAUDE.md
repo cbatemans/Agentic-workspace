@@ -27,5 +27,13 @@ Soy Carlos y trabajo desde el móvil, sin conocimientos de programación. Explí
 - Las claves de API NUNCA se guardan en el repositorio ni en la sesión web. Si un script las necesita, dímelo y decidiremos cómo manejarlas.
 - Ten en cuenta que en la sesión web el acceso a internet desde los scripts está restringido. Si un script necesita una API externa, avísame antes de escribirlo.
 
+## Trabajo con Copilot
+- Copilot ve mi correo, calendario y carpetas corporativas; tú no. Reparto: Copilot recopila y resume, tú piensas y construyes, y Copilot entrega y archiva.
+- Cuando una tarea dependa de datos de mi correo o carpetas, no los des por conocidos: pídeme un resumen ya filtrado (sin datos sensibles innecesarios) o dime qué debo pedirle a Copilot.
+- Al terminar un trabajo, dime en una línea qué debe hacer Copilot después (guardar el archivo, preparar el envío, agendar el seguimiento).
+- Toda la información de trabajo es confidencial: no pidas ni uses más datos corporativos de los necesarios.
+
 ## Aprendizajes
 Cuando surja algo no trivial (límite de una API, error que se repite, decisión que tomamos juntos, suposición que resultó falsa), propónmelo en una línea y espera mi respuesta. Si digo que sí, añádelo a learnings.md con la fecha de hoy (si no puedes confirmarla, pregúntamela) y guarda el cambio siguiendo las reglas de "Cómo trabajar con el repositorio". No registres detalles de una sola tarea, cosas que ya estén en una directiva, claves, datos personales ni nombres de terceros. Registra solo hechos comprobados, no suposiciones.
+
+Al cerrar un trabajo importante o repetible, pregúntame en una línea: "¿Guardo esto como aprendizaje o directiva?". Así el repositorio se mantiene al día con el trabajo real.
